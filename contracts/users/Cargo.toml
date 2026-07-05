@@ -1,5 +1,5 @@
 [package]
-name = "notes"
+name = "tip-jar"
 version = "0.0.0"
 edition = "2021"
 publish = false
